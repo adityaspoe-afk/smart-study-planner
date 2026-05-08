@@ -1,0 +1,10 @@
+{
+  "name": "Smart Study Planner",
+  "description": "An AI-powered academic workload manager that creates optimized daily study schedules based on exam deadlines and task difficulty.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "AI-based priority sorting",
+    "Smart daily scheduling",
+    "Subject & exam tracking"
+  ]
+}
